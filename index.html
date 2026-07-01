@@ -1,0 +1,464 @@
+<!doctype HTML>
+<html>
+    <head>
+        <title>GM photo studio</title>
+        <link rel="stylesheet" href="index.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Finlandica+Headline:ital,wght@0,100..900;1,100..900&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+       <style>
+
+        body{
+    background: url(https://img.magnific.com/free-vector/flower-seamless-pattern-background_1217-761.jpg?semt=ais_hybrid&w=740&q=80);
+}
+nav{
+    background-color:#F6F1EF;
+    height:100px;  
+    margin: -10px; 
+}
+ .logo{
+        border-radius: 25px;
+        margin-top:20px;
+        margin-left:30px;
+    }
+.nav-item{
+     
+   font-family: "PT Sans", sans-serif;
+    display: inline;
+     margin-left: 30px;
+     padding: 10px;
+}
+.nav-link{
+    color: black;
+    text-decoration: none;
+    justify-content: center;
+    font-size:25px;
+}
+.navbar-nav{
+    margin-left: 750px;
+    margin-top:-50px;
+}
+.services{
+    display: none;
+    padding: 10px;
+    z-index:100;
+    position: absolute;
+    margin-left:300px;
+    
+}
+.nav-servies{
+    list-style-type: none;
+    padding: 10px;
+    
+}
+.services-link{
+    text-decoration: none;
+    color:black;
+    font-size: 20px;
+}
+.nav-link:hover,.services-link:hover{
+    color:grey;
+
+}
+
+.nav-link:hover{
+     transform: scale(1.15);
+}
+.dropdown:hover   .services{
+    display: block;
+}
+.container{
+   width:1300px;
+   height:700px;
+   position:relative;
+   overflow:hidden;
+   margin-left:100px;
+   margin-top:50px;
+
+}
+
+.container img{
+    width:1300px;
+    height:700px;
+    position:absolute;
+    opacity:0;
+    animation:slideshow 25s infinite;
+    transition:opacity 1s ease-in-out;
+
+}
+
+.container img:nth-child(1){
+    animation-delay:0s;
+
+}
+
+.container img:nth-child(2){
+    animation-delay:5s;
+}
+
+.container img:nth-child(3){
+    animation-delay:10s;
+
+}
+
+
+.container img:nth-child(4){
+    animation-delay:15s;
+}
+
+.container img:nth-child(5){
+    animation-delay:20s;
+}
+
+@keyframes slideshow {
+    
+    0% {  opacity:0;
+
+
+}
+
+5%
+{
+    opacity:1;
+}
+
+20%
+{
+    opacity:1;
+}
+
+25%
+{
+    opacity:0;
+}
+
+100%
+{
+    opacity:0;
+}
+
+
+}
+.container2{
+    height: 300px;
+    width:250px;
+    display: flex;
+    flex-direction: row;
+    margin-left: 100px;
+    gap: 10px;
+}
+.nav1{
+   background-color:#FFF0E4;
+    height:250px;  
+    justify-content: center;
+}
+p{
+
+    margin-left: 300px;
+    font-size:15px;
+    margin-top: 20px;
+    padding: 20px;
+     font-family: "Open Sans", sans-serif;
+}
+.btn{
+    background-color: bisque;
+      border-radius: 5px;
+    color: black;
+    border:none;
+    padding:10px;
+    font-size: 15px;
+    margin-left: 680px;
+    margin-top:20px;
+    width:150px;
+}
+.logo1{
+    margin-left: 100px;
+}
+.para{
+    color:black;
+    margin-left: 750px;
+    margin-top: -300px;
+    font-size: 25px;
+}
+.para1{
+    font-size: 15px;
+    margin-left: 750px;
+    margin-top: -50px;
+      font-family: "Open Sans", sans-serif;
+    
+}
+.btn1{
+    background-color: bisque;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    padding:10px;
+    font-size: 15px;
+    margin-left: 780px;
+    margin-top:-10px;
+    width:150px;
+
+}
+.nav2{
+    height:200px;
+}
+.para2{
+    color:black;
+    font-size:25px;
+    padding: 60px;
+    
+}
+.para3{
+    font-size: 15px;
+    width:800px;
+    margin-left: 650px;
+    margin-top:-150px;
+}
+.para4{
+    color:black;
+    font-size: 30px;
+    margin-left: 630px;
+}
+.container3{
+    display: flex;
+    gap: 40px;
+    margin-left: 100px;
+}
+
+.card{
+    text-align: center;
+}
+
+.card p{
+    margin: 10px 0 0 0;
+    padding: 0;
+    font-size: 18px;
+    color:black;
+}
+.watch-btn{
+    background-color: bisque;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 25px;
+    margin-top: 15px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    font-family: "PT Sans", sans-serif;
+}
+
+.watch-btn:hover{
+    opacity: 0.9;
+}
+.card{
+    width: 400px;
+    text-align: center;
+}
+.footer{
+    background:#f2f2f2;
+    padding:30px 50px;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:center;
+    gap:120px;
+    align-items:flex-start;
+}
+
+.footer-logo{
+    height: 50px;
+    width:50px;
+}
+.footer-links{
+    list-style: none;   
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li{
+    margin-bottom: 12px;
+}
+
+.footer-links a{
+    text-decoration: none; 
+    color: black;         
+    font-size: 15px;
+    font-family: "PT Sans", sans-serif;
+}
+
+.footer-links a:hover{
+    transform: font-size 0.3s ease;         
+}
+.footer-box{
+    width:320px;
+}
+
+.footer-box p{
+    margin:10px 0;
+    padding:0;
+}
+
+.social-icons{
+    margin-top:15px;
+}
+
+.social-icons a{
+    font-size:35px;
+    margin-right:20px;
+    color:black;
+}
+       </style>
+
+    </head>
+    <body>
+        <nav>
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/017/425/246/small/premium-letter-gm-logo-design-with-water-wave-concept-gm-letter-logo-design-with-modern-trendy-vector.jpg" height="60" width="60" class="logo">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item dropdown"><a href="wedding.html" class="nav-link">Services</a><i class="fa-solid fa-angle-down"></i>
+                    <ul class="services">
+                        <li class="nav-servies"><a href="wedding.html" class="services-link">Wedding photography</a></li>
+                        <li class="nav-servies"><a href="kids.html" class="services-link">kids photography</a></li>
+                        <li class="nav-servies"><a href="jewellery.html" class="services-link">Jewellery photography</a></li>
+                        <li class="nav-servies"><a href="food.html" class="services-link">Food photography</a></li>
+                        <li class="nav-servies"><a href="meternityshoot.html" class="services-link">Maternity photography</a></li>
+                        <li class="nav-servies"><a href="birthday.html" class="services-link">birthday photography</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+        
+            </ul>
+        </nav>
+
+        <div class="container">
+            <img src="https://images.pexels.com/photos/30372650/pexels-photo-30372650/free-photo-of-romantic-outdoor-pre-wedding-couple-portrait.jpeg">
+            <img src="https://studioa.amarramesh.com/wp-content/uploads/2022/11/Top-candid-wedding-photographer-chennai-1.jpeg">
+            <img src="https://studioa.amarramesh.com/wp-content/uploads/2022/11/Jay-linda-wedding-blog-poster-2048x1365.jpg">
+            <img src="https://studioa.amarramesh.com/wp-content/uploads/2022/11/ravi-pillai-son.jpeg">
+            <img src="https://studioa.amarramesh.com/wp-content/uploads/2023/10/couple-shoot-1.jpg">
+        </div>
+        <br> <br> <br> <br>
+        <div class="container2">
+            <img src="https://studioa.amarramesh.com/wp-content/uploads/2023/10/couple-shoot-1.jpg">
+            <img src="https://studioa.amarramesh.com/wp-content/uploads/2023/07/1B57833-Edit-1-scaled-1-2048x1366.jpeg">
+            <img src="https://studioa.amarramesh.com/wp-content/uploads/2022/11/dinesh-vyshnavi-featured.jpeg">
+        </div>
+        <br> <br> <br> <br>
+        <nav class="nav1">
+            <p>A picture is worth thousand words they say, but we feel wedding photographs are more than that. For the amount of love, joy, <br>promise, dreams and memories they carry within, it is an endless journey of emotions that the couple gets to experience on the big <br>day.we make sure not a moment is missed when you are in the flow of the occasion.</p>
+            <button class="btn">View Gallery</button>
+        </nav>
+        <br> <br> <br> <br>
+        <img src="https://studioa.amarramesh.com/wp-content/uploads/2022/11/pollachi-sanjana-puneeth-outdoor-couple-shoot-6-1.jpeg" height="400" width="600" class="logo1">
+        <P class="para">WEDDING PHOTOGRAPHS</P><br>
+        <p class="para1">We love moving pictures as much as we love stills. With the cuts and callouts, every wedding film we make is a collage of all those memorable moments that you didn’t want to miss. More importantly, we take pleasure in giving you a wedding film that is a perfect accompaniment to our style of photography.</P>
+        <button class="btn1">Watch Us</button>
+        <br> <br> <br> <br> <br>
+        <nav class="nav2">
+            <p class="para2">AWARDS.</p>
+            <P class="para3">Anytime, it is the client’s happiness that we look to be rewarded with.Every smile is a badge etched. <br>But we must say it does feel good to be recognised as the best in the Industry in esteemed platforms, <br>on more than one occasions.
+
+</P>
+        </nav>
+<br> <br> <br> <br>
+<p class="para4">OTHER SERVICES</p>
+<div class="container3">
+    
+    <div class="card">
+        <img src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dwd542794c/homepage/shopByCategory/pendants-3-4-26.jpg" height="300" width="400">
+        <h3>Jewellery Photography</h3>
+        <p class="service-text">
+            Our aim is to showcase the beauty and elegance of every jewellery piece through stunning photography. We focus on capturing intricate details, brilliance, and craftsmanship to create images that leave a lasting impression.
+        </p>
+         <button class="watch-btn">Watch Us</button>
+    </div>
+
+    <div class="card">
+        <img src="https://studioa.amarramesh.com/wp-content/uploads/2017/06/Kids-photography-chennai.jpg" height="300" width="400">
+        <h3>Kids Photography</h3>
+        <p class="service-text">
+            Our aim is to redefine kids photography with artistic pictures that capture the magic of childhood as it is. Every smile, expression, and playful moment is preserved beautifully to create memories that last a lifetime.
+        </p>
+         <button class="watch-btn">Watch Us</button>
+    </div>
+
+    <div class="card">
+        <img src="https://zivamoms.com/cdn/shop/files/dsc06901_web_a51fbf0b-62f9-4454-a611-a374bbbee833.jpg?v=1763044953" height="300" width="400">
+        <h3>Maternity Photography</h3>
+        <p class="service-text">
+            Our aim is to celebrate the beautiful journey of motherhood through timeless maternity photographs. We capture the love, joy, and anticipation of this special phase with creative and heartfelt imagery that families can cherish forever.
+        </p>
+         <button class="watch-btn">Watch Us</button>
+    </div>
+    </div>
+<footer class="footer">
+    <div class="footer-container">
+
+
+        <div class="footer-box">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/017/425/246/small/premium-letter-gm-logo-design-with-water-wave-concept-gm-letter-logo-design-with-modern-trendy-vector.jpg"
+                 class="footer-logo">
+
+            <h3>GM Photo Studio</h3>
+
+            <p class="footer-text">
+                GM Photo Studio specializes in capturing life's most beautiful
+                moments through creative photography and cinematic videography.
+                From weddings and maternity shoots to kids and jewelry photography,
+                we turn precious memories into timeless treasures.
+            </p>
+        </div>
+
+
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+
+            <ul class="footer-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="wedding.html">Wedding Photography</a></li>
+                <li><a href="kids.html">Kids Photography</a></li>
+                <li><a href="meternityshoot.html">Maternity Photography</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h3>Contact Us</h3>
+
+            <p>
+                Address:<br>
+                GM Photo Studio,<br>
+                Hyderabad, Telangana,<br>
+                India.
+            </p>
+
+            <p>
+                Call Us:<br>
+                +91 7330682832
+            </p>
+
+            <p>
+                Mail Us:<br>
+                gmphotostudio@gmail.com
+            </p>
+
+            <p>Follow Us:</p>
+
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+</html>

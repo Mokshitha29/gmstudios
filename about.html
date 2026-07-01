@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      background: url(https://img.magnific.com/free-vector/flower-seamless-pattern-background_1217-761.jpg?semt=ais_hybrid&w=740&q=80);
+      font-family: "PT Sans", sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav{
+    background-color:#F6F1EF;
+    height:100px;  
+    margin: -10px; 
+}
+ .logo{
+        border-radius: 25px;
+        margin-top:20px;
+        margin-left:30px;
+    }
+.nav-item{
+     
+   font-family: "PT Sans", sans-serif;
+    display: inline;
+     margin-left: 30px;
+     padding: 10px;
+}
+.nav-link{
+    color: black;
+    text-decoration: none;
+    justify-content: center;
+    font-size:25px;
+}
+.navbar-nav{
+    margin-left: 750px;
+    margin-top:-50px;
+}
+.services{
+    display: none;
+    padding: 10px;
+    z-index:100;
+    position: absolute;
+    margin-left:300px;
+    
+}
+.nav-servies{
+    list-style-type: none;
+    padding: 10px;
+    
+}
+.services-link{
+    text-decoration: none;
+    color:black;
+    font-size: 20px;
+}
+.nav-link:hover,.services-link:hover{
+    color:blue;
+}
+.dropdown:hover   .services{
+    display: block;
+}
+
+    .about-us, .our-mission, .why-us, .team, .achievements {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .stats {
+      background-color: bisque;
+      display: flex;
+      justify-content: space-around;
+      padding: 20px;
+    }
+
+    /* Team Section - Cards */
+    .our-team {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .team-card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      width: 300px;
+      text-align: center;
+      padding: 20px;
+      transition: transform 0.3s ease;
+    }
+
+    .team-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .team-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .team-card h5 {
+      margin-top: 15px;
+      font-size: 20px;
+    }
+ 
+
+
+
+.footer{
+    background:#f2f2f2;
+    padding:30px 50px;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:center;
+    gap:120px;
+    align-items:flex-start;
+}
+
+.footer-logo{
+    height: 50px;
+    width:50px;
+}
+.footer-links{
+    list-style: none;   
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li{
+    margin-bottom: 12px;
+}
+
+.footer-links a{
+    text-decoration: none; 
+    color: black;         
+    font-size: 15px;
+    font-family: "PT Sans", sans-serif;
+}
+
+.footer-links a:hover{
+    color: blue;          
+}
+.footer-box{
+    width:320px;
+}
+
+.footer-box p{
+    margin:10px 0;
+    padding:0;
+}
+
+.social-icons{
+    margin-top:15px;
+}
+
+.social-icons a{
+    font-size:35px;
+    margin-right:20px;
+    color:black;
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+   <nav>
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/017/425/246/small/premium-letter-gm-logo-design-with-water-wave-concept-gm-letter-logo-design-with-modern-trendy-vector.jpg" height="60" width="60" class="logo">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item dropdown"><a href="#services" class="nav-link">Services</a><i class="fa-solid fa-angle-down"></i>
+                    <ul class="services">
+                        <li class="nav-servies"><a href="wedding.html" class="services-link">Wedding photography</a></li>
+                        <li class="nav-servies"><a href="kids.html" class="services-link">kids photography</a></li>
+                        <li class="nav-servies"><a href="jewellery.html" class="services-link">Jewellery photography</a></li>
+                        <li class="nav-servies"><a href="food.html" class="services-link">Food photography</a></li>
+                        <li class="nav-servies"><a href="meternityshoot.html" class="services-link">Maternity photography</a></li>
+                      
+                         <li class="nav-servies"><a href="birthday.html" class="services-link">birthday photography</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+        
+            </ul>
+        </nav>
+
+  <!-- About Us -->
+  <section class="about-us" id="about">
+    <h1 style="font-size: 30px;">About Us</h1>
+    <p style="font-size: 25px; font-weight: 10px;">Welcome to GM Studios, where we transform your special moments into timeless memories.
+             We are a professional photography service dedicated to capturing life's most meaningful events with 
+             creativity, passion, and attention to detail.
+
+                      At GM Studios, we specialize in a wide range of photography services including 
+                        weddings, pre-wedding shoots, birthdays, engagements, baby shoots, product photography, food photography, 
+                           corporate events, and special occasions. Our experienced photographers use modern equipment and creative techniques 
+                             to deliver high-quality photographs that tell your unique story.
+
+      Our website makes booking photography services simple and convenient.
+                         Browse our gallery, explore our services, and schedule your event online. Once your booking is confirmed, 
+                     our professional photography team will be there to capture every important moment.</p>
+  </section>
+
+  <!-- Mission -->
+  <section class="our-mission">
+    <h1 style="font-size: 30px;">Our Mission</h1>
+    <p style="font-size: 25px; font-weight: 10px;"> At GM Studios, our mission is to provide exceptional photography and videography services that 
+    preserve life’s most cherished memories while exceeding customer expectations. We believe that 
+    every moment deserves to be captured with creativity, professionalism, and reliability. Our team 
+    is dedicated to blending artistic vision with technical expertise, ensuring that each photograph 
+    tells a unique story. By combining modern equipment, innovative techniques, and a passion for 
+    detail, we strive to deliver timeless images that reflect the emotions, beauty, and significance 
+    of every occasion. More than just pictures, we aim to create lasting memories that our clients 
+    can treasure for years to come.</p>
+  </section>
+
+  <!-- Why Us -->
+  <section class="why-us">
+    <h1 style="font-size: 30px;">Why Choose GM Studios?</h1>
+  
+  <p style="font-size: 25px; font-weight: 10px;">
+    Choosing GM Studios means entrusting your memories to a team of passionate professionals who 
+    combine creativity with technical expertise. Our experienced photographers and editors use 
+    modern equipment and advanced editing techniques to deliver high-quality photo and video coverage 
+    that truly captures the essence of your special moments. We make the process simple and stress-free 
+    with an easy online booking system, flexible scheduling, and customized packages designed to suit 
+    your unique needs. Beyond just photography, we pride ourselves on timely delivery, transparent 
+    communication, and dedicated customer support before, during, and after your event. With affordable 
+    pricing and a proven track record of over 1000 happy clients, GM Studios has become a trusted name 
+    for weddings, corporate events, product shoots, and personal celebrations. Every picture we take 
+    tells a story — and we are honored to help you preserve yours beautifully for a lifetime.
+  </p>
+
+
+   
+  </section>
+
+  <!-- Team Section -->
+  <section class="team">
+    <h1 style="font-size: 30px;">Our Team</h1>
+    <div class="our-team">
+      <div class="team-card">
+        <img src="https://thumbs.dreamstime.com/b/female-photographer-12339770.jpg" alt="Photographer">
+        <h5>Photographer</h5>
+      </div>
+      <div class="team-card">
+        <img src="https://t3.ftcdn.net/jpg/02/81/81/86/360_F_281818663_XXRCNuGktKeZsnknqWkKI0rR4JPWui3H.jpg" alt="Editor">
+        <h5>Editor</h5>
+      </div>
+      <div class="team-card">
+        <img src="https://img.magnific.com/free-photo/woman-doing-close-up-photoshoot-studio_53876-14476.jpg?semt=ais_hybrid&w=740&q=80" alt="Album Maker">
+        <h5>Album Maker</h5>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements -->
+  <section class="achievements">
+    <div class="stats">
+      <div>
+        <h2>500+</h2>
+        <p>Events Covered</p>
+      </div>
+      <div>
+        <h2>1000+</h2>
+        <p>Happy Clients</p>
+      </div>
+      <div>
+        <h2>5+</h2>
+        <p>Years of Experience</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+<footer class="footer">
+    <div class="footer-container">
+
+
+        <div class="footer-box">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/017/425/246/small/premium-letter-gm-logo-design-with-water-wave-concept-gm-letter-logo-design-with-modern-trendy-vector.jpg"
+                 class="footer-logo">
+
+            <h3>GM Photo Studio</h3>
+
+            <p class="footer-text">
+                GM Photo Studio specializes in capturing life's most beautiful
+                moments through creative photography and cinematic videography.
+                From weddings and maternity shoots to kids and jewelry photography,
+                we turn precious memories into timeless treasures.
+            </p>
+        </div>
+
+
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+
+            <ul class="footer-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="wedding.html">Wedding Photography</a></li>
+                <li><a href="kids.html">Kids Photography</a></li>
+                <li><a href="meternityshoot.html">Maternity Photography</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h3>Contact Us</h3>
+
+            <p>
+                Address:<br>
+                GM Photo Studio,<br>
+                Hyderabad, Telangana,<br>
+                India.
+            </p>
+
+            <p>
+                Call Us:<br>
+                +91 7330682832
+            </p>
+
+            <p>
+                Mail Us:<br>
+                gmphotostudio@gmail.com
+            </p>
+
+            <p>Follow Us:</p>
+
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+
+
+</body>
+</html>

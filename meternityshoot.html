@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>meternity shoot</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+
+
+ <style>
+    body {
+      background: url(https://img.magnific.com/free-vector/flower-seamless-pattern-background_1217-761.jpg?semt=ais_hybrid&w=740&q=80);
+      font-family: "PT Sans", sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav{
+    background-color:#F6F1EF;
+    height:100px;  
+    margin: -10px; 
+}
+ .logo{
+        border-radius: 25px;
+        margin-top:20px;
+        margin-left:30px;
+    }
+.nav-item{
+     
+   font-family: "PT Sans", sans-serif;
+    display: inline;
+     margin-left: 30px;
+     padding: 10px;
+}
+.nav-link{
+    color: black;
+    text-decoration: none;
+    justify-content: center;
+    font-size:25px;
+}
+.navbar-nav{
+    margin-left: 750px;
+    margin-top:-50px;
+}
+.services{
+    display: none;
+    padding: 10px;
+    z-index:100;
+    position: absolute;
+    margin-left:300px;
+    
+}
+.nav-servies{
+    list-style-type: none;
+    padding: 10px;
+    
+}
+.services-link{
+    text-decoration: none;
+    color:black;
+    font-size: 20px;
+}
+.nav-link:hover,.services-link:hover{
+    color:blue;
+}
+.dropdown:hover   .services{
+    display: block;
+}
+
+
+    
+
+    .book-btn{
+        height: 60px;
+        width: 200px;
+        background-color: bisque;
+        border: none;
+        border-radius: 10px;
+        text-align: center;
+        font-size: 20px;
+        transition:all 0.3s ease;
+        align-items: center;
+      margin-left: 650px;
+    }
+
+    .abt-shoot{
+        display: flex;
+        margin:30px;
+        padding: 30px;
+    }
+
+    .abt-shoot-content{
+        margin: 20px;
+        padding: 30px;
+        justify-content: center;
+
+    }
+
+    .book-btn:hover{
+      transform: scale(1.08);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    }
+
+
+    .container-pkgs{
+        display: flex;
+        margin-left: 30px;
+        padding: 30px;
+        
+    }
+.card{
+    margin: 30px;
+    padding: 20px;
+    align-items: center;
+    text-align: center;
+    background-color: antiquewhite;
+    height: 300px;
+    width: 400px;
+
+}
+
+.list{
+    list-style: none;
+}
+
+.card h3{
+    background-color: whitesmoke;
+    width: 400px;
+    height:60px ;
+    text-align: center;
+    justify-content: center;
+}
+
+.meternity-gallery{
+ column-count:3;
+    column-gap:18px;
+    margin: 30px;
+}
+
+.meternity-gallery img{
+
+ width:100%;
+    margin-bottom:15px;
+    
+    display:block;
+    border: 2px solid lightgrey;
+     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+
+}
+
+.meternity-gallery img:hover{
+       transform: scale(1.08);
+     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.footer{
+    background:#f2f2f2;
+    padding:30px 50px;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:center;
+    gap:120px;
+    align-items:flex-start;
+}
+
+.footer-logo{
+    height: 50px;
+    width:50px;
+}
+.footer-links{
+    list-style: none;   
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li{
+    margin-bottom: 12px;
+}
+
+.footer-links a{
+    text-decoration: none; 
+    color: black;         
+    font-size: 15px;
+    font-family: "PT Sans", sans-serif;
+}
+
+.footer-links a:hover{
+    color: blue;          
+}
+.footer-box{
+    width:320px;
+}
+
+.footer-box p{
+    margin:10px 0;
+    padding:0;
+}
+
+.social-icons{
+    margin-top:15px;
+}
+
+.social-icons a{
+    font-size:35px;
+    margin-right:20px;
+    color:black;
+}
+
+.shoot-process{
+   
+    text-align: center;
+    font-size: 20px;
+
+}
+
+
+
+.container{
+    width:100%;
+    max-width:1100px;
+    height:600px;
+    margin:auto;
+    position:relative;
+}
+
+.container img{
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    opacity:0;
+    animation:fadeSlide 15s infinite;
+}
+
+.container img:nth-child(1){ animation-delay:0s; }
+.container img:nth-child(2){ animation-delay:3s; }
+.container img:nth-child(3){ animation-delay:6s; }
+.container img:nth-child(4){ animation-delay:9s; }
+.container img:nth-child(5){ animation-delay:12s; }
+
+@keyframes fadeSlide{
+    0%,20%{
+        opacity:1;
+    }
+    25%,100%{
+        opacity:0;
+    }
+}
+
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        height:auto;
+        padding:20px;
+    }
+
+    .navbar-nav{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+        padding:0;
+    }
+
+    .container{
+        height:300px;
+    }
+
+    .abt-shoot{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .container-pkgs{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .meternity-gallery{
+        column-count:1;
+    }
+
+    .footer-container{
+        flex-direction:column;
+        align-items:center;
+        gap:40px;
+        text-align:center;
+    }
+
+}
+
+    </style>
+
+
+</head>
+<body>
+
+
+    <!-- Navbar -->
+        <nav>
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/017/425/246/small/premium-letter-gm-logo-design-with-water-wave-concept-gm-letter-logo-design-with-modern-trendy-vector.jpg" height="60" width="60" class="logo">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item dropdown"><a href="#services" class="nav-link">Services</a><i class="fa-solid fa-angle-down"></i>
+                    <ul class="services">
+                        <li class="nav-servies"><a href="wedding.html" class="services-link">Wedding photography</a></li>
+                        <li class="nav-servies"><a href="kids.html" class="services-link">kids photography</a></li>
+                        <li class="nav-servies"><a href="jewellery.html" class="services-link">Jewellery photography</a></li>
+                        <li class="nav-servies"><a href="food.html" class="services-link">Food photography</a></li>
+                        <li class="nav-servies"><a href="meternityshoot.html" class="services-link">Maternity photography</a></li>
+                        
+                            <li class="nav-servies"><a href="birthday.html" class="services-link">birthday photography</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+        
+            </ul>
+        </nav>
+
+
+
+  <!-----------------------------------------------------------------main content---------------------------------------------------------------->
+  <h2 style="text-align: center; ">Celebrating Motherhood with Love</h2>
+  <div class="container">
+    <img src="https://www.athiniphotos.in/wp-content/uploads/2024/08/Love-in-Full-Bloom-Capturing-Joy-and-Connection-in-a-Garden-Maternity-Session-22-1536x1024.jpg" class="cont-img">
+  <img src="https://lizputnam.com/wp-content/uploads/2023/01/Wyoming-maternity-photographer-5.jpg" alt=""  class="cont-img">
+  <img src="https://shotkit.com/wp-content/uploads/2022/09/when-to-take-maternity-pictures-zara-hamdane.jpeg" alt=""  class="cont-img">
+  <img src="https://images-pw.pixieset.com/page/4496646/Graham_Maternity_Photographer-Jessica_Piek_Photography-139c0687-2500.jpg" alt=""  class="cont-img">
+<img src="https://phometo.com/images/gallery/maternity_photo_studio.jpg" alt=""  class="cont-img">
+</div>
+  <br><br><br>
+
+<button class="book-btn">book now</button>
+
+<!-------------------------------------------------------------about the shoot---------------------------------------------------------------------------------------->
+   <div class="abt-shoot">
+
+    <div class="abt-shoot-img">
+        <img src="https://images.stockcake.com/public/4/9/3/49396c47-bd85-4038-ad5a-35071f5e0e23_large/outdoor-photo-shoot-stockcake.jpg">
+
+    </div>
+
+
+    <div class="abt-shoot-content">
+        <p style="font-size: 20px;">Motherhood is one of the most beautiful and life-changing journeys in a woman's life.
+             Our maternity photography sessions are designed to celebrate this special chapter by capturing the love, excitement,
+              and emotions that come with welcoming a new member into the family.
+
+At GM Studios, we create elegant and timeless maternity portraits that reflect your unique personality and story.
+ Whether you prefer a cozy indoor session, a scenic outdoor location, or a themed photoshoot, our experienced photographers
+  will guide you through every step to ensure you feel comfortable and confident.</p>
+
+<p style=" font-size: 20px;">We focus on capturing genuine moments, beautiful expressions, and the special bond between parents and their soon-to-arrive baby.
+     From candid photographs to artistic portraits, every image is carefully captured and professionally edited to create memories that 
+     you and your family will cherish forever.
+
+Our maternity shoots are typically recommended 
+between the 28th and 36th week of pregnancy, when the baby bump is beautifully visible and mothers feel
+ comfortable posing. We also offer outfit guidance, creative pose suggestions, and customized themes to make your session 
+ truly memorable.
+
+Celebrate the beauty of motherhood with GM Studios and create memories that will last a lifetime.</p>
+
+    </div>
+
+   </div>
+
+
+   <!-------------------------------------------------our packages---------------------------------------------------------------------------->
+
+   <div class="container-pkgs">
+
+
+    <div class="card"> 
+
+        <h3>Basic</h3>
+        <ul class="list">
+            <li class="list-items">10 Professionally Edited Photos</li>
+            <li class="list-items">1 Outfit Change</li>
+            <li class="list-items">Indoor or Outdoor Location</li>
+            <li class="list-items">Digital Photo Delivery</li>
+            <li class="list-items">Basic Retouching</li>
+            <br>
+            <li class="list-items"> <strong> Price: 4,999 </strong></li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Premium</h3>
+        <ul class="list">
+            <li class="list-items">25 Professionally Edited Photos</li>
+            <li class="list-items">Up to 3 Outfit Changes</li>
+            <li class="list-items">Indoor & Outdoor Locations</li>
+            <li class="list-items">Creative Props Included</li>
+            <li class="list-items">Premium Photo Retouching</li>
+            <br>
+            <li class="list-items"> <strong>Price: 9,999 </strong></li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Luxury</h3>
+        <ul class="list">
+            <li class="list-items">50+ Professionally Edited Photos</li>
+            <li class="list-items">Unlimited Outfit Changes</li>
+            <li class="list-items">Multiple Locations</li>
+            <li class="list-items">Premium Props & Themes</li>
+            <li class="list-items">Couple & Family Portraits Included</li>
+             <li class="list-items">Luxury Photo Album</li>
+              <li class="list-items">Cinematic Highlight Video</li>
+              <li class="list-items"> <strong>Price: 14,999 </strong></li>
+        </ul>
+
+    </div>
+   </div>
+
+
+   <!--------------------------------------------------------photo gallery---------------------------------------------------------------------------->
+    <h2 style="text-align: center;">Maternity moments</h2>
+    <h1 style="text-align: center;">Gallery</h1>
+    <h2 style="text-align: center;">Beautiful memories captured with love&#10084;&#65039;</h2>
+
+    <div class="meternity-gallery">
+           <img src="https://i.pinimg.com/736x/df/34/16/df341674d8083e4f7c2cbef2088aa7fb.jpg"  class="gallery">
+
+           <img src="https://chitrageek.com/wp-content/uploads/2024/05/MaternityTraditionalSareePhotoshoot-1.webp" class="gallery">
+
+           <img src="https://phometo.com/images/gallery/maternity_Photoshoot_locations_in_Bangalore.jpg"  class="gallery">
+
+           <img src="https://justatinabit.com/wp-content/uploads/2022/12/seattle-maternity-photos-studio-photo-shoot-seattle-blogger-maternity-photo-with-toddler-5.jpg"  class="gallery">
+          
+           <img src="https://www.oxanaalexphotography.com/wp-content/uploads/2022/09/studio-maternity-photoshoot-04.jpg"  class="gallery">
+        
+           <img src="https://mir-s3-cdn-cf.behance.net/project_modules/hd_webp/9e667e210227119.670dd4a725cf9.jpg"  class="gallery">
+          
+           <img src="https://phometo.com/images/gallery/maternity_photo_studio.jpg"  class="gallery">
+         
+           <img src="https://i.pinimg.com/736x/6e/06/ac/6e06ac63022aea9c710216aac892223e.jpg" alt="" class="gallery">
+         
+           <img src="https://hellophotographyaustin.com/wp-content/uploads/2022/03/austin-maternity-pictures-797x1024.jpg"  class="gallery">
+          
+           <img src="https://bangalorephotographers.in/images/banners/02d538aba8f9f2c9441a6a50b4da992c.jpg" class="gallery">
+         
+           <img src="https://images.squarespace-cdn.com/content/v1/57db43f16a4963fc3355ecf4/1517417570336-LG64G265CX3WLTDWBLLH/ke17ZwdGBToddI8pDm48kLR2rgEg1jPu1GtjV4K1vZ97gQa3H78H3Y0txjaiv_0fDoOvxcdMmMKkDsyUqMSsMWxHk725yiiHCCLfrh8O1z4YTzHvnKhyp6Da-NYroOW3ZGjoBKy3azqku80C789l0scl71iiVnMuLeEyTFSXT3qwhEKW1IfUKL5GUNLdDa9MjuPXcXiDenG_NSvE-2lGCg/DSC_8323.jpg?format=2500w" alt="" class="gallery">
+          
+           <img src="https://sarahdrewryphoto.com/wp-content/uploads/2024/02/s-26-2048x1639.jpg" alt="" class="gallery">
+          
+           <img src="https://www.athiniphotos.in/wp-content/uploads/2023/07/Embracing-the-Journey-A-Comprehensive-Guide-to-Pre-Pregnancy-Photoshoots.jpg" alt="" class="gallery">
+         
+           <img src="https://i.pinimg.com/originals/66/dc/db/66dcdb1625ee754ce3fa5c07940e6fb6.jpg" alt="" class="gallery">
+          
+           <img src="https://i.pinimg.com/originals/1a/a0/7c/1aa07c967606c58d1069c6d96395ebfb.jpg" alt="" class="gallery">
+         
+           <img src="https://ourmomento.sg/wp-content/uploads/2024/01/indian-maternity-photoshoot-singapore-photography-services-at-botanic-gardens-bandstand-by-our-momento-30.jpeg" alt="" class="gallery">
+         
+           <img src="https://png.pngtree.com/background/20230611/original/pngtree-pregnant-lady-in-red-dresses-standing-in-the-woods-with-an-picture-image_3169343.jpg" alt="" class="gallery">
+          
+           <img src="https://i.pinimg.com/originals/56/a5/fe/56a5fe1a778533a5c06f391fb49765da.jpg" alt="" class="gallery"><img src="" alt="" class="gallery">
+          
+           <img src="https://images.pexels.com/photos/15872771/pexels-photo-15872771.jpeg?cs=srgb&dl=pexels-kashmir-creative-forever-481995968-15872771.jpg&fm=jpg" alt="" class="gallery"><img src="" alt="" class="gallery">
+          
+           <img src="https://learn.zoner.com/wp-content/uploads/2022/05/how-to-do-an-outdoor-maternity-photoshoot-scaled.jpg" alt="" class="gallery"><img src="" alt="" class="gallery">
+          
+           <img src="https://images.squarespace-cdn.com/content/v1/550b19b4e4b01743e6b49e83/1676784621736-SZHK5DX026JNRKC2FLMN/maternity-+pregnancy-+belly+photography-11.jpg" alt="" class="gallery"><img src="" alt="" class="gallery">
+          
+           <img src="https://images-pw.pixieset.com/elementfield/94261943/traditional-maternity-shoot-ideas-little_vows-b03a7af0.jpg" alt="" class="gallery">
+
+           <img src="https://i.pinimg.com/originals/10/7a/90/107a902085514007001e300e47c859c5.jpg" alt="" class="gallery">
+          
+           <img src="https://static.vecteezy.com/system/resources/thumbnails/055/653/146/small_2x/indian-pregnant-woman-in-traditional-dress-stands-against-vibrant-floral-backdrop-maternity-portrait-photo.jpg" alt="" class="gallery">
+
+           <img src="https://i.pinimg.com/originals/3e/15/df/3e15df8240a0b1eb04d731e35f384962.jpg" alt="" class="gallery">
+          
+           <img src="https://i.pinimg.com/736x/24/cb/6e/24cb6e5b4ac3743b5c7942b53e8a0d1d.jpg" alt="" class="gallery">
+
+           
+
+
+
+             <img src="https://i.pinimg.com/736x/8c/b9/f2/8cb9f2974fd252d60f9755d0e0e881b5.jpg" alt="" class="gallery">
+
+              <img src="https://images.boldsky.com/img/2023/05/image-of-a-bride-in-a-pre-wedding-shoot-outfit-1685527348.jpg" alt="" class="gallery">
+
+               <img src="https://www.yabeshphotography.com/wp-content/uploads/2022/11/Suganth-divya-maternity-photography-coimbatore-2-1200x900.jpg" alt="" class="gallery">
+
+                <img src="https://thumbs.dreamstime.com/b/indian-couple-posing-maternity-baby-shoot-couple-posing-lawn-green-grass-women-falunting-her-baby-264716749.jpg" alt="" class="gallery">
+
+                 <img src="https://images-pw.pixieset.com/site/BAxvyK/yAOdyn/0V7A1930-d986e716-1000.JPG" class="gallery">
+
+                  <img src="https://chitrageek.com/wp-content/uploads/2024/05/VintagestyledMaternityShoot-721x1024.webp" alt="" class="gallery">
+
+                   <img src="https://i.pinimg.com/originals/9b/f2/16/9bf2162a5604b8da7bd73a80b6785907.jpg" alt="" class="gallery">
+
+                    <img src="https://i.pinimg.com/736x/e0/10/50/e01050ccd9f67f0063c3a6d78a24525f.jpg" alt="" class="gallery">
+                     <img src="https://i.pinimg.com/originals/cb/84/c1/cb84c111c59b1c97c6e367b7787305eb.jpg" alt="" class="gallery">
+                      <img src="https://i.pinimg.com/originals/29/7f/95/297f95f867e1495cde0375304e241721.jpg" alt="" class="gallery">
+                       <img src="https://wallpapers.com/images/hd/maternity-pictures-7x4izi230sfpullz.jpg" alt="" class="gallery">
+
+                        <img src="https://i.pinimg.com/originals/f6/78/27/f67827294fa6a3bcdb05cbe6e2f7f292.jpg" alt="" class="gallery">
+                         <img src="https://images.pexels.com/photos/20298119/pexels-photo-20298119.jpeg?cs=srgb&dl=pexels-george-chambers-413080139-20298119.jpg&fm.jpg" alt="" class="gallery">
+                          <img src="https://i.pinimg.com/736x/3d/8a/66/3d8a668b23a7c7e1796e5246a0742724.jpg" alt="" class="gallery">
+                           <img src="https://i.pinimg.com/originals/fe/d2/66/fed2665ee35bb172779f5e18b7a007d2.jpg" alt="" class="gallery">
+                            <img src="https://cdn.diycraftsy.com/wp-content/uploads/2022/11/DIY-Maternity-Shoot-Ideas-To-Take-Photos-at-Home.jpg" alt="" class="gallery">
+                             <img src="https://i.pinimg.com/originals/90/7a/10/907a109f0cf04dd6e3557902a62bac20.jpg" alt="" class="gallery">
+                              <img src="https://i.pinimg.com/originals/52/54/6a/52546a5c9b1c5b2937844580a32ed71e.jpg" alt="" class="gallery">
+                   
+                              <img src="https://wallpapers.com/images/hd/maternity-pictures-7x4izi230sfpullz.jpg" >
+                              
+        <img src="https://www.oxanaalexphotography.com/wp-content/uploads/2023/01/couple-maternity-photoshoot-ideas-43.jpg" alt="">
+          <img src="https://i.pinimg.com/736x/39/da/6c/39da6c0ba4141905e6753bf3c43b5431.jpg" alt="">
+                <img src="https://i.pinimg.com/736x/20/23/1d/20231daa65b516a42a7de95b29d0c86b.jpg" alt="">
+
+            <img src="https://i.pinimg.com/originals/69/e0/dd/69e0dd2e7543f96134c06e56dcf0e584.jpg" alt="">
+
+
+
+    </div>
+
+    <br><br>
+
+    <!----------------------------------------------------our shoot process---------------------------------------------------------------------------------->
+
+     <div class="shoot-process">
+
+
+        <h2 style="text-align: center;">Shoot Process</h2>
+    <p>
+        1. Consultation
+
+We begin with a friendly consultation to understand your preferences, ideas, location choices, outfits, and desired theme for the maternity shoot.
+
+<br>2. Planning & Preparation
+
+Our team helps you plan the session by suggesting suitable outfits, props, poses, and locations to ensure a comfortable and memorable experience.
+
+<br> 3. Photoshoot Day
+
+Relax and enjoy your special day while our professional photographers capture beautiful and natural moments in a comfortable environment.
+
+ <br> 4. Professional Editing
+
+Every selected photograph is carefully edited and enhanced to create stunning, high-quality images that preserve your precious memories.
+
+<br>5. Delivery
+
+Your final photographs are delivered digitally and, depending on your package, can also be provided in a premium photo album.
+    </p>
+      
+
+
+     </div>
+     <br><br>
+ <!----------------------------------------------------session booking---------------------------------------------------------------------------------->
+ <h2 style="text-align: center;">Book Your Session</h2>
+<p style="text-align: center; font-size: 20px;">Let's capture the beautiful journey of motherhood. click below to book .</p>
+
+
+<button class="book-btn" id="contact">book now</button>
+<br><br>
+
+
+<!----------------------footer---------------------------------------->
+<footer class="footer">
+    <div class="footer-container">
+
+
+        <div class="footer-box">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/017/425/246/small/premium-letter-gm-logo-design-with-water-wave-concept-gm-letter-logo-design-with-modern-trendy-vector.jpg"
+                 class="footer-logo">
+
+            <h3>GM Photo Studio</h3>
+
+            <p class="footer-text">
+                GM Photo Studio specializes in capturing life's most beautiful
+                moments through creative photography and cinematic videography.
+                From weddings and maternity shoots to kids and jewelry photography,
+                we turn precious memories into timeless treasures.
+            </p>
+        </div>
+
+
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+
+            <ul class="footer-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="wedding.html">Wedding Photography</a></li>
+                <li><a href="birthday.html">Birthday Photography</a></li>
+                <li><a href="kids.html">kids Photography</a></li>
+                <li><a href="meternityshoot.html">Meternity Photography</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h3>Contact Us</h3>
+
+            <p>
+                Address:<br>
+                GM Photo Studio,<br>
+                Hyderabad, Telangana,<br>
+                India.
+            </p>
+
+            <p>
+                Call Us:<br>
+                +91 7330682832
+            </p>
+
+            <p>
+                Mail Us:<br>
+                gmphotostudio@gmail.com
+            </p>
+
+            <p>Follow Us:</p>
+
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+</body>
+</html>

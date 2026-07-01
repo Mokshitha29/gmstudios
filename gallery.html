@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+       body{
+    background: url(https://img.magnific.com/free-vector/flower-seamless-pattern-background_1217-761.jpg?semt=ais_hybrid&w=740&q=80);
+}
+nav{
+    background-color:#F6F1EF;
+    height:100px;  
+    margin: -10px; 
+}
+ .logo{
+        border-radius: 25px;
+        margin-top:20px;
+        margin-left:30px;
+    }
+.nav-item{
+     
+   font-family: "PT Sans", sans-serif;
+    display: inline;
+     margin-left: 30px;
+     padding: 10px;
+}
+.nav-link{
+    color: black;
+    text-decoration: none;
+    justify-content: center;
+    font-size:25px;
+}
+.navbar-nav{
+    margin-left: 500px;
+    margin-top:-50px;
+}
+.services{
+    display: none;
+    padding: 10px;
+    z-index:100;
+    position: absolute;
+    margin-left:300px;
+    
+}
+.nav-servies{
+    list-style-type: none;
+    padding: 10px;
+    
+}
+.services-link{
+    text-decoration: none;
+    color:black;
+    font-size: 20px;
+}
+.nav-link:hover,.services-link:hover{
+    color:blue;
+}
+.dropdown:hover   .services{
+    display: block;
+}
+   
+    .head1{
+        margin-left: 550px;
+        font-size:40px;
+        
+        
+    }
+    .para1{
+       margin-left:350px;
+       font-size: 40px;
+        
+    }
+    .container{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap:20px;
+        margin-top: 10px;
+        align-items: center;
+        .img1{
+            height:250px;
+            width:400px;
+            filter:drop-shadow(5px 5px 10px rgb(60, 59, 59));
+            transition: transform 0.3s ease;
+          
+        }
+        .img1:hover{
+            filter:blur(0px);
+            transform: translateY(-10px);
+            
+        }
+
+    }
+    .head2{
+      margin-left: 200px;
+      
+    }
+    .para2{
+        margin-left: 150px;
+        font-size: 20px;
+      }
+      footer{
+    background:#f2f2f2;
+    padding:30px 50px;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:center;
+    gap:120px;
+    align-items:flex-start;
+}
+
+.footer-logo{
+    height: 50px;
+    width:50px;
+}
+.footer-links{
+    list-style: none;   
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li{
+    margin-bottom: 12px;
+}
+
+.footer-links a{
+    text-decoration: none; 
+    color: black;         
+    font-size: 15px;
+    font-family: "PT Sans", sans-serif;
+}
+
+.footer-links a:hover{
+    color: blue;          
+}
+.footer-box{
+    width:320px;
+}
+
+.footer-box p{
+    margin:10px 0;
+    padding:0;
+}
+
+.social-icons{
+    margin-top:15px;
+}
+
+.social-icons a{
+    font-size:35px;
+    margin-right:20px;
+    color:black;
+}
+    </style>
+</head>
+<body>
+    <nav>
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/017/425/246/small/premium-letter-gm-logo-design-with-water-wave-concept-gm-letter-logo-design-with-modern-trendy-vector.jpg" height="60" width="60" class="logo">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item dropdown"><a href="#services" class="nav-link">Services</a><i class="fa-solid fa-angle-down"></i>
+                    <ul class="services">
+                        <li class="nav-servies"><a href="wedding.html" class="services-link">Wedding photography</a></li>
+                        <li class="nav-servies"><a href="kids.html" class="services-link">kids photography</a></li>
+                        <li class="nav-servies"><a href="jewellery.html" class="services-link">Jewellery photography</a></li>
+                        <li class="nav-servies"><a href="food.html" class="services-link">Food photography</a></li>
+                        <li class="nav-servies"><a href="meternityshoot.html" class="services-link">Maternity photography</a></li>
+                        <li class="nav-servies"><a href="birthday.html" class="services-link">Birthday photography</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+        
+            </ul>
+        </nav>
+        <div>
+             <h1 class="head1">GALLERY</h1>
+             <p style="font-size: 30px; font-style: italic;margin-left: 250px;">Capturing Elegance Artistic visuals for your special ceremony</p>
+        <img style="width:100%; height: 600px;" src="https://www.conceptphotography.co.in/uploads/sections/1770030379_ABOUT_US_1.jpg">
+    <P class="para1">IT TAKES MORE THAN JUST WORK <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;WITH CAMERA</P>
+    <br>
+    <p style="font-style:italic; font-size: 25px; margin-left: 20px; ">Experience the grandeur of Telugu weddings through our lens. At Zero Watts Photography, we capture every sacred tradition and Embrace the elegance of your big day with Zero Watts Photography. From heartfelt moments to intricate details, we create artistic and timeless visuals that reflect the beauty of your celebration. Let us turn your cherished memories into a lasting masterpiece.</p>
+    </div>
+    <br><br>
+    <div class="container">
+        
+        <img class="img1" src="https://studioa.amarramesh.com/wp-content/uploads/2022/11/Jay-linda-wedding-blog-poster-2048x1365.jpg">
+        <img class="img1" src="https://studioa.amarramesh.com/wp-content/uploads/2023/07/1B57833-Edit-1-scaled-1-2048x1366.jpeg">
+        <img class="img1" src="https://studioa.amarramesh.com/wp-content/uploads/2022/11/PK-Outdoor-Blog-1-2.jpeg">
+        <img class="img1" src="https://studioa.amarramesh.com/wp-content/uploads/2022/11/pollachi-sanjana-puneeth-outdoor-couple-shoot-6-1.jpeg">
+        <img class="img1" src="https://studioa.amarramesh.com/wp-content/uploads/2022/11/Destination-wedding-photography.jpeg">
+        <img class="img1" src="https://studioa.amarramesh.com/wp-content/uploads/2022/11/couple-photoshoot-1.jpeg">
+        <img class="img1" src="https://studioa.amarramesh.com/wp-content/uploads/2022/11/best-wedding-photogtrapher.jpeg">
+        <img class="img1" src="https://studioa.amarramesh.com/wp-content/uploads/2022/11/mithun-rayane-radhika-daughter-1.jpeg">
+        <img class="img1" src="https://studioa.amarramesh.com/wp-content/uploads/2022/11/top-wedding-photographer-usa.jpeg">
+        <img class="img1" src="https://studioa.amarramesh.com/wp-content/uploads/2022/11/couple-photoshoot-1.jpeg">
+        <img class="img1" src="https://studioa.amarramesh.com/wp-content/uploads/2022/11/studioa-wedding-photographer-chennai-2-1.jpeg">
+        <img class="img1" src="https://studioa.amarramesh.com/wp-content/uploads/2022/11/A-tale-of-love-Mekhala-gareth.jpeg">
+        <img class="img1" src="https://studioa.amarramesh.com/wp-content/uploads/2022/11/best-destination-wedding-Photographer-8-1.jpeg">
+        <img class="img1" src="https://studioa.amarramesh.com/wp-content/uploads/2022/11/antony-pooja-wedding-featured.jpeg">
+        <img class="img1" src="https://studioa.amarramesh.com/wp-content/uploads/2022/11/2018-12-27_0014-2048x1365.jpeg">
+        <img class="img1" src="https://studioa.amarramesh.com/wp-content/uploads/2022/11/Grammar-of-love-Ankit-Shylaja.jpeg">
+        <img class="img1" src="https://studioa.amarramesh.com/wp-content/uploads/2022/11/2017-blog-cover.jpeg">
+        <img class="img1" src="https://studioa.amarramesh.com/wp-content/uploads/2022/11/tamil-brahmin-wedding.jpeg">
+    </div>
+    <br><br>
+    <h1 class="head2">Capture Your Moments in Magic — Explore the Grounds</h1>
+    <p class="para2">Discover every corner of The Shooting Spot through immersive videos that bring our thematic spaces and scenic landscapes to life. <br>And make it memorable forever</p>
+    <br><br><br>
+    <footer class="footer">
+    <div class="footer-container">
+
+
+        <div class="footer-box">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/017/425/246/small/premium-letter-gm-logo-design-with-water-wave-concept-gm-letter-logo-design-with-modern-trendy-vector.jpg"
+                 class="footer-logo">
+
+            <h3>GM Photo Studio</h3>
+
+            <p class="footer-text">
+                GM Photo Studio specializes in capturing life's most beautiful
+                moments through creative photography and cinematic videography.
+                From weddings and maternity shoots to kids and jewelry photography,
+                we turn precious memories into timeless treasures.
+            </p>
+        </div>
+
+
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+
+            <ul class="footer-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="wedding.html">Wedding Photography</a></li>
+                <li><a href="kids.html">Kids Photography</a></li>
+                <li><a href="meternityshoot.html">Maternity Photography</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h3>Contact Us</h3>
+
+            <p>
+                Address:<br>
+                GM Photo Studio,<br>
+                Hyderabad, Telangana,<br>
+                India.
+            </p>
+
+            <p>
+                Call Us:<br>
+                +91 7330682832
+            </p>
+
+            <p>
+                Mail Us:<br>
+                gmphotostudio@gmail.com
+            </p>
+
+            <p>Follow Us:</p>
+
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+
+</body>
+</html>
